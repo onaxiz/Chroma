@@ -1,26 +1,22 @@
-.DS_Store
-
-# Xcode
+# === Xcode ===
 DerivedData/
+build/
+
+# User-specific settings
 *.xcuserstate
 *.xcuserdata/
+
+# Workspace user data
 *.xcworkspace/xcuserdata/
-*.moved-aside
-*.xccheckout
-*.xcscmblueprint
-build/
-*.dSYM/
-*.dSYM.zip
-*.dSYM.tar
 
 # Swift Package Manager
-.build/
 .swiftpm/
+.build/
 
-# CocoaPods
+# CocoaPods (если вдруг будешь использовать)
 Pods/
 
-# Carthage
+# Carthage (на всякий случай)
 Carthage/Build/
 
 # Fastlane
@@ -29,5 +25,25 @@ fastlane/Preview.html
 fastlane/screenshots/
 fastlane/test_output/
 
-# Code Coverage
-*.xcresult
+# Archives
+*.xcarchive
+
+# Simulator
+*.simulatorlog
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
+
+# Temporary files
+*.tmp
+*.swp
+
+# Secrets (на будущее)
+.env
+.env.*
+*.key
+*.p12
+*.mobileprovision
